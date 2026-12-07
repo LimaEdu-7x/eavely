@@ -1,0 +1,15 @@
+[package]
+name = "eavely-agents"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+eavely-common = { path = "../common" }
+eavely-core = { path = "../core" }
+# preserve_order: ao instalar os hooks, o settings.json do usuário mantém a ordem das chaves.
+serde_json = { version = "1", features = ["preserve_order"] }
+# Servidor do pipe assíncrono (previsto no design: serviços em tokio).
+tokio = { version = "1", features = ["rt-multi-thread", "net", "io-util", "sync", "time", "macros"] }
+tracing = "0.1"

@@ -1,0 +1,30 @@
+# Cópia local do makepad-hal (MIT), com um patch: não cria as threads de gamepad (ver CREDITS.md na raiz).
+[package]
+name = "makepad-hal"
+version = "1.0.0"
+authors = ["Makepad"]
+edition = "2021"
+description = "Makepad HAL: the command/event interface below Cx (windows, GPU resources, input, timers), its session tables, GPU ledger and a headless backend"
+license = "MIT OR Apache-2.0"
+homepage = "https://github.com/makepad/makepad/"
+repository = "https://github.com/makepad/makepad/"
+
+[dependencies]
+makepad-a11y = { git = "https://github.com/makepad/makepad", rev = "506ec05105b9adb08d1d21f9879df181b5244ea7", version = "0.1.0" }
+makepad-relax-api = { git = "https://github.com/makepad/makepad", rev = "506ec05105b9adb08d1d21f9879df181b5244ea7", version = "1.0.0" }
+makepad-key-code = { git = "https://github.com/makepad/makepad", rev = "506ec05105b9adb08d1d21f9879df181b5244ea7", version = "0.1.0" }
+# The font service rasterises glyphs with the same tables and outlines the text layout shapes.
+makepad-font-core = { git = "https://github.com/makepad/makepad", rev = "506ec05105b9adb08d1d21f9879df181b5244ea7", version = "1.0.0" }
+# FastMap (lib.rs): the object maps of the per-draw path
+fxhash = { git = "https://github.com/makepad/makepad", rev = "506ec05105b9adb08d1d21f9879df181b5244ea7", version = "0.2.1" }
+
+[features]
+# the #[relax_api] wrappers and table entries; only the `makepad` loader enables it
+host-shims = []
+
+[target.'cfg(not(target_arch = "wasm32"))'.dependencies]
+makepad-remote = { git = "https://github.com/makepad/makepad", rev = "506ec05105b9adb08d1d21f9879df181b5244ea7", version = "0.1.0" }
+makepad-gpu-trace = { git = "https://github.com/makepad/makepad", rev = "506ec05105b9adb08d1d21f9879df181b5244ea7", version = "1.0.0" }
+
+[target.'cfg(windows)'.dependencies]
+makepad-windows-sys = { git = "https://github.com/makepad/makepad", rev = "506ec05105b9adb08d1d21f9879df181b5244ea7", version = "0.1.0" }

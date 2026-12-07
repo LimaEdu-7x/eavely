@@ -1,0 +1,9 @@
+# chave = texto. {nome} é argumento. Toda chave tem que existir também em en.txt (teste).
+pedido.titulo = {agente} quer usar {ferramenta}
+pedido.permitir = Permitir
+pedido.negar = Negar
+pedido.sempre = Sempre
+pedido.no_terminal = Responder no terminal
+pergunta.outro = Outro…
+pergunta.no_terminal = Responda no terminal
+aviso.terminou = {agente} terminou

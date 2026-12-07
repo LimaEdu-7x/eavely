@@ -1,0 +1,17 @@
+[package]
+name = "eavely-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+# Servidor de TESTE do pipe. Fica na mesma pasta do eavely-cli para o cliente confiar nele.
+# Nunca entra no instalador.
+[[bin]]
+name = "servidor-teste"
+path = "src/bin/servidor-teste.rs"
+
+[dependencies]
+eavely-common = { path = "../../crates/common" }
+eavely-tasks = { path = "../../crates/tasks" }
+serde_json = "1"

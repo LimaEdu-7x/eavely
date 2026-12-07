@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="198" height="22" role="img" aria-label="Projeto Brasileiro: Open-Source">
+  <title>Projeto Brasileiro: Open-Source</title>
+  <rect width="116" height="22" fill="#111111"/>
+  <rect x="116" width="82" height="22" fill="#FF6A1A"/>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" text-anchor="middle">
+    <text x="58" y="15" fill="#FFFFFF">Projeto Brasileiro</text>
+    <text x="157" y="15" fill="#111111">Open-Source</text>
+  </g>
+</svg>

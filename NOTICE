@@ -1,0 +1,36 @@
+﻿Eavely
+Copyright 2026 Eavely contributors
+
+O código-fonte do Eavely é distribuído sob a Apache License, Version 2.0 (arquivo LICENSE).
+
+ATENÇÃO: a Apache 2.0 NÃO cobre o personagem Eavy nem a arte derivada do Mochi
+--------------------------------------------------------------------------------
+O Eavy (desenho, aparência, expressões e animações como personagem, e os ícones e imagens que o mostram)
+deriva do Mochi, do Coucou, que é de Louis Raillé (Copyright (c) 2026, todos os direitos reservados:
+LICENSE-ASSETS.md do Coucou). O Eavely usa o personagem com permissão escrita do autor, limitada a uso não
+comercial e ao próprio Eavely (limites em CREDITS.md).
+
+Essa permissão não passa para terceiros. Quem copiar, modificar ou redistribuir este código sob a Apache 2.0
+não recebe direito de usar o personagem: troque-o por um seu ou peça a permissão a Louis Raillé.
+
+Notice in English: the Apache License 2.0 covers the source code only. It does NOT cover the Eavy character or
+any artwork derived from Coucou's Mochi (Copyright (c) 2026 Louis Raillé, all rights reserved). Eavely uses it
+under the author's written, non-commercial permission, which does not extend to forks or redistributions.
+
+A Apache 2.0 também NÃO cobre a logo nem o nome Eavely
+--------------------------------------------------------------------------------
+A logo do Eavely (arte do autor do projeto: assets/eavely.ico, assets/eavely-tray.ico e as demais imagens em
+assets/ que a mostram) e o nome "Eavely" têm todos os direitos reservados ao autor. Não os use em outros
+projetos, forks distribuídos ou produtos sem permissão.
+Forks devem trocar a logo e o nome.
+
+Notice in English: the Apache License 2.0 does NOT cover the Eavely logo or the "Eavely" name. All rights
+reserved. Distributed forks must use their own logo and name.
+
+Código de terceiros
+-------------------
+- Coucou (https://github.com/Louis-CFM/coucou): trechos portados sob a MIT License,
+  Copyright (c) 2026 Louis Raillé. Texto em LICENSE-MIT; arquivos listados em CREDITS.md.
+- Makepad (https://github.com/makepad/makepad): MIT License, Copyright (c) 2023 Makepad B.V. Inclui a cópia
+  modificada em third_party/makepad-hal.
+- Fontes incluídas na instalação: SIL Open Font License 1.1 (FONTES-LICENCAS.txt).

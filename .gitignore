@@ -1,0 +1,18 @@
+target/
+/dist/
+
+# Chaves de assinatura e segredos: nunca no git
+*.key
+*.minisign
+*.pfx
+*.p12
+*.pem
+.env*
+*.log
+
+# Notas e configurações locais
+.maestri/
+.claude/
+.gemini/
+CLAUDE.md
+AGENTS.md

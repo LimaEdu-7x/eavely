@@ -1,0 +1,12 @@
+[package]
+name = "eavely-tasks"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+# Motivo: SQLite em WAL para ilha e CLI escreverem juntas.
+# "bundled" compila o SQLite junto: nada a instalar no PC do usuário.
+rusqlite = { version = "0.43", features = ["bundled"] }
+tracing = "0.1"

@@ -1,0 +1,27 @@
+[package]
+name = "eavely-ui"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+eavely-core = { path = "../core" }
+# Cliente do pipe da janela de Configurações.
+eavely-agents = { path = "../agents" }
+# Só o tipo `Idioma` (os textos da interface ficam em crates/ui/i18n).
+eavely-common = { path = "../common" }
+# Tipos das caixas do runtime: Plano da casca e Midia do Windows.
+eavely-shell = { path = "../shell" }
+eavely-media = { path = "../media" }
+# Lista de tarefas (abertas e propostas) que o runtime publica.
+eavely-tasks = { path = "../tasks" }
+# Prateleira de arquivos (File shelf) que o runtime publica.
+eavely-shelf = { path = "../shelf" }
+# Só para achar o HWND da janela do Makepad e entregar à casca (mesma versão do crates/shell).
+windows = { version = "0.62.2", features = ["Win32_Foundation", "Win32_UI_WindowsAndMessaging"] }
+# Makepad 2.0 do GitHub, fixado. O 1.0.0 do crates.io não tem DrawVector nem leitura do quadro.
+makepad-widgets = { git = "https://github.com/makepad/makepad", rev = "506ec05105b9adb08d1d21f9879df181b5244ea7", default-features = false }
+png = "0.17"
+# Log do ✕ e do arrasto vai para o log de arquivo (eavely-common::log), não para o stdout do release.
+tracing = "0.1"

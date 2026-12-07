@@ -1,0 +1,275 @@
+# Interface texts (crates/ui). Same format as crates/common/i18n: key = text, {name} is an argument.
+# Every key must also exist in pt.txt (test). Source of each text: coucou/windows/src/i18n/strings.json.
+
+# Date and time (toLocaleDateString/TimeString en-US; closed.ts:49-70, island.ts:1551-1554)
+hora.relogio = 12
+data.formato = {semana}, {mes} {dia}
+# idle island: time and date at the right end
+parada.formato = {hora}  {semana} {mes}/{dia}
+semana.0 = Sun
+semana.1 = Mon
+semana.2 = Tue
+semana.3 = Wed
+semana.4 = Thu
+semana.5 = Fri
+semana.6 = Sat
+mes.1 = Jan
+mes.2 = Feb
+mes.3 = Mar
+mes.4 = Apr
+mes.5 = May
+mes.6 = Jun
+mes.7 = Jul
+mes.8 = Aug
+mes.9 = Sep
+mes.10 = Oct
+mes.11 = Nov
+mes.12 = Dec
+
+# Narrator (Eavely originals: Coucou has no accessible names on the island)
+a11y.ilha = Eavely
+a11y.fechada = island closed, Enter opens
+a11y.compacta = island compact, Enter opens
+a11y.aberta = island open, Esc folds
+a11y.dobrar = Fold
+a11y.musica = Playing: {texto}
+hud.volume = Volume {pct}%
+hud.mudo = Muted
+hud.bateria = Battery {pct}%
+hud.tomada = Plugged in {pct}%
+
+# Approval (views.ts:583-602)
+aprovacao.precisa = needs permission
+aprovacao.negar = Deny
+aprovacao.permitir = Allow
+aprovacao.sempre = Always
+aprovacao.no_terminal = Reply in terminal
+aprovacao.sem_comando = …
+aprovacao.origem_incerta = couldn't tell if this is the Maestro
+aprovacao.a11y_pedido = {agente} needs permission: {pedido}
+
+# Question (views.ts:643-701)
+pergunta.perguntando = is asking
+pergunta.perguntando_n = is asking ({i} of {n})
+pergunta.texto_livre = is asking a question
+pergunta.sem_texto = Claude needs an answer.
+pergunta.no_seu_terminal = Answer it in your terminal.
+pergunta.no_terminal = Answer in terminal
+pergunta.ok = Done
+
+# Finished (views.ts:733-757)
+terminou.claude = Claude Code finished
+terminou.outro = finished
+terminou.sem_texto = Session finished
+terminou.abrir = Open terminal
+terminou.ok = OK
+a11y.fechar = Close
+
+# Tasks (Eavely original)
+tarefas.titulo = Tasks
+tarefas.mais = +{n}
+tarefas.aceitar = Accept
+tarefas.vazia = Nothing to do.
+tarefas.vazia_sub = Ask the agent or add one in the terminal.
+tarefas.aviso_nova = Task proposed: {texto}
+tarefas.aviso_duplicada = Already exists: {texto}
+a11y.tarefa = {texto}, Space completes
+a11y.proposta = AI proposal: {texto}
+
+# Pomodoro (Eavely original)
+pomodoro.nome = Pomodoro
+pomodoro.foco = focus
+pomodoro.pausa = break
+pomodoro.pausa_longa = long break
+pomodoro.ciclo = {i} of {n}
+pomodoro.comecar = Start
+pomodoro.pausar = Pause
+pomodoro.continuar = Resume
+pomodoro.pular = Skip
+pomodoro.parar = Reset
+pomodoro.confirmar = Reset the pomodoro?
+pomodoro.confirmar_pular = Skip this phase?
+pomodoro.cancelar = Cancel
+pomodoro.predef = {f}/{p} min
+pomodoro.personalizado = Custom
+pomodoro.auto = Advance on its own
+a11y.editar_tempo = Edit the time
+pomodoro.ciclos_ate = Cycles until long break
+pomodoro.minutos = {n} min
+pomodoro.hoje = Today: {t} focused
+pomodoro.hoje_zero = Today: 0m
+pomodoro.dur_hm = {h}h {m}m
+pomodoro.dur_m = {m}m
+pomodoro.menos = −
+pomodoro.mais = +
+cfg.iniciar = Start with Windows
+cfg.reduzir = Reduce motion
+cfg.hover = Open on mouse hover
+cfg.atalho = Timer shortcut
+cfg.hud_volume = Volume popup
+cfg.hud_bateria = Battery popup
+cfg.ligado = on
+cfg.desligado = off
+a11y.configuracoes = Settings
+a11y.mudo = Mute
+a11y.desmudar = Unmute
+
+# Media (Narrator)
+a11y.aleatorio = Shuffle
+a11y.anterior = Previous
+a11y.proxima = Next
+a11y.repetir = Repeat
+a11y.tocar = Play
+a11y.pausar = Pause
+
+# Shelf (upload.ts:33-38)
+soltar.titulo = Drop your files here
+soltar.pdf = PDF
+soltar.imagens = Images
+soltar.codigo = Code
+soltar.docs = Docs
+shelf.pasta = Folder
+shelf.remover = Remove {nome}
+shelf.limpar = Clear all
+shelf.excluido = File deleted by the user
+shelf.menos = less
+shelf.pagina = Page {i} of {n}
+
+# Header tabs (Narrator)
+a11y.aba_inicio = Home
+a11y.aba_soltar = Drop files
+a11y.aba_pomodoro = Pomodoro
+
+# Dizzy (views.ts:765-766)
+tonto.titulo = Too many hits at once.
+tonto.sub = Give me a sec — back to work in three seconds.
+
+# Menu do ícone na bandeja (tray.rs do Coucou)
+bandeja.abrir = Open
+bandeja.config = Settings
+bandeja.sair = Quit
+cfg.todas = All settings
+# settings window
+janela.geral = General
+janela.huds = Alerts (HUD)
+janela.atalhos = Shortcuts
+janela.hover_dica = Hovering the island opens it; it folds shortly after the pointer leaves.
+janela.recolher = Close by itself
+janela.recolher_dica = seconds after leaving the island
+janela.monitor = The island lives on
+janela.monitor_auto = Automatic
+janela.monitor_n = Monitor {n} · {l}×{a}
+janela.relogio = Clock on the idle island
+janela.relogio_dica = Time and date when nothing is happening.
+janela.huds_dica = Short alert in the island; the Windows one still shows.
+janela.atalho_ilha = Open the island
+janela.atalhos_dica = They work in any app. Click a shortcut to change it, then press the new keys — Esc cancels.
+janela.aperte = Press the keys…
+janela.nenhum = none
+janela.sem_ilha = No answer from the island. Check that Eavely is running; nothing is saved without it.
+janela.tentar = Try again
+janela.buscar = Search settings
+janela.grupo = Island
+janela.nada = Nothing found
+janela.sub_geral = The island, how it behaves and where it lives.
+janela.sub_huds = Short volume and battery alerts.
+janela.sub_pomodoro = Focus and break lengths.
+janela.sub_atalhos = The keys that open the island and the timer.
+janela.sec_avisos = Alerts in the island
+janela.sec_tempos = Lengths
+janela.sec_atalhos = From anywhere
+janela.minutos = minutes
+janela.ciclos = cycles
+janela.restaurar = Restore defaults
+janela.hover = Open on hover
+janela.em_breve = Coming soon
+janela.abas = Active pills
+janela.agentes = Agents
+janela.chat = Chat
+janela.integracoes = Integrations
+janela.mail_geral = Overview
+janela.regras = Rules
+janela.proibidas = Banned words
+janela.vip = VIP
+janela.sub_abas = The pills shown in the island, their order and their colours.
+janela.sub_agentes = Claude Code, Codex and the other agents Eavy follows.
+janela.sub_chat = The AI of the island's chat, with your own keys.
+janela.sub_integracoes = GitHub, GitLab, n8n, Notion and the rest.
+janela.sub_mail = Your mail in the island.
+janela.som = Sound
+janela.pasta_sons = Open sounds folder
+janela.recarregar_sons = Reload sounds
+janela.alertas_todas = Open for every pill's alerts
+janela.fechada_mostra = Closed island shows
+janela.recap = Weekly recap
+janela.idioma = Language
+janela.abas_dica = Choosing the tools shown in the island is not available yet.
+janela.principal = Main tool
+janela.onde_programa = Where you code
+janela.ia_do_chat = AI for the chat
+janela.claude_dica = With the hooks, Claude Code requests and questions show up on the island.
+janela.ganchos_instalar = Install hooks
+janela.ganchos_remover = Uninstall hooks
+janela.uso_plano = Plan usage
+janela.uso_ilha = Show in the island
+janela.uso_fechada = Show in the closed island
+janela.assinaturas = Your AI subscriptions
+janela.chave_api = API key
+janela.modelo = Model
+janela.provedores = Chat providers
+janela.locais = Local models
+janela.compativel = OpenAI-compatible
+janela.spotify_dica = The song playing already shows in the island, through Windows.
+janela.mail_dica = Mail will use Gmail. It does not work yet.
+janela.abrir_chat = Open the chat
+janela.ir_alerta = Go to the waiting permission or question
+janela.abrir_terminal = Open the terminal
+janela.proxima_aba = Next pill
+janela.aba_anterior = Previous pill
+janela.mudo = Mute or unmute Eavy
+janela.para_mesa = Send Eavy to the desktop
+janela.guarda_roupa = Open the wardrobe
+janela.na_ilha = In the open island
+janela.fechar_ilha = Close the island
+janela.permitir = Allow the agent's request
+janela.negar = Deny the agent's request
+janela.abas_lado = Next or previous pill
+janela.aba_numero = Go to pill 1 to 9
+janela.itens_lista = Navigate list items
+janela.abrir_item = Open selected item
+janela.diff = Open / close current diff
+janela.enviar = Send the message
+janela.nova_conversa = Start a new chat
+janela.abrir_config = Open Settings
+janela.fixar = Keep the island open
+janela.atualizacoes = Updates
+versao.avisar = Tell me about new versions
+versao.verificar = Check now
+versao.instalar = Install {v}
+versao.verificando = Checking for a new version…
+versao.baixando = Downloading… {p} %
+versao.instalando = Installing… Eavely closes and comes back by itself.
+versao.em_dia = Eavely is up to date
+versao.voce_tem = You have {v}
+versao.voltar = Go back to {v}
+versao.confirmar = Click again to go back to {v}
+versao.rodape = An update is installed only after your click, once its signature is checked.
+versao.pergunta = Get new versions from the island?
+versao.pergunta_linha = Eavy checks Eavely's releases a few times a day and tells you when one is out. Nothing about you is sent.
+versao.sim = Yes, tell me
+versao.nao = No thanks
+versao.saiu = Eavely {v} is out
+versao.falhou = The update didn't go through
+versao.agora = Update now
+versao.depois = Later
+versao.ok = OK
+janela.sobre = About
+janela.sobre_credito = Interface and animations from Coucou, by Louis Raillé. Eavy is based on the Coucou character.
+hooks.nao = Status: not installed.
+hooks.sim = Status: installed. They apply to new Claude Code sessions.
+hooks.outro_dev = Status: installed by the other channel (Dev).
+hooks.outro_stable = Status: installed by the other channel (stable).
+hooks.aviso = This changes your Claude Code settings (settings.json). A copy is kept first.
+hooks.trazer = Move to this channel
+hooks.confirmar_instalar = Click again to change Claude Code
+hooks.confirmar_remover = Click again to remove

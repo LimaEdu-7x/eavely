@@ -1,0 +1,275 @@
+# Textos da interface (crates/ui). Mesmo formato do crates/common/i18n: chave = texto, {nome} é argumento.
+# Toda chave tem que existir também em en.txt (teste). Origem de cada texto: coucou/windows/src/i18n/strings.json.
+
+# Data e hora (toLocaleDateString/TimeString pt-BR; closed.ts:49-70, island.ts:1551-1554)
+hora.relogio = 24
+data.formato = {semana}, {dia} de {mes}
+# ilha parada: hora e data na ponta direita
+parada.formato = {hora}  {semana} {dia}/{mes}
+semana.0 = dom.
+semana.1 = seg.
+semana.2 = ter.
+semana.3 = qua.
+semana.4 = qui.
+semana.5 = sex.
+semana.6 = sáb.
+mes.1 = jan.
+mes.2 = fev.
+mes.3 = mar.
+mes.4 = abr.
+mes.5 = mai.
+mes.6 = jun.
+mes.7 = jul.
+mes.8 = ago.
+mes.9 = set.
+mes.10 = out.
+mes.11 = nov.
+mes.12 = dez.
+
+# Narrador (originais do Eavely: o Coucou não tem nomes acessíveis na ilha)
+a11y.ilha = Eavely
+a11y.fechada = ilha fechada, Enter abre
+a11y.compacta = ilha compacta, Enter abre
+a11y.aberta = ilha aberta, Esc dobra
+a11y.dobrar = Dobrar
+a11y.musica = Tocando: {texto}
+hud.volume = Volume {pct}%
+hud.mudo = Mudo
+hud.bateria = Bateria {pct}%
+hud.tomada = Na tomada {pct}%
+
+# Aprovação (views.ts:583-602; strings.json "needs permission", "Deny", "Allow", "Reply in terminal")
+aprovacao.precisa = precisa de permissão
+aprovacao.negar = Negar
+aprovacao.permitir = Permitir
+aprovacao.sempre = Sempre
+aprovacao.no_terminal = Responder no terminal
+aprovacao.sem_comando = …
+aprovacao.origem_incerta = não consegui saber se é o Maestro
+aprovacao.a11y_pedido = {agente} precisa de permissão: {pedido}
+
+# Pergunta (views.ts:643-701. Sem tradução no strings.json: textos próprios)
+pergunta.perguntando = está perguntando
+pergunta.perguntando_n = está perguntando ({i} de {n})
+pergunta.texto_livre = está fazendo uma pergunta
+pergunta.sem_texto = Claude precisa de uma resposta.
+pergunta.no_seu_terminal = Responda no seu terminal.
+pergunta.no_terminal = Responder no terminal
+pergunta.ok = OK
+
+# Terminou (views.ts:733-757)
+terminou.claude = Claude Code terminou
+terminou.outro = terminou
+terminou.sem_texto = Sessão encerrada
+terminou.abrir = Abrir terminal
+terminou.ok = OK
+a11y.fechar = Fechar
+
+# Tarefas (original do Eavely)
+tarefas.titulo = Tarefas
+tarefas.mais = +{n}
+tarefas.aceitar = Aceitar
+tarefas.vazia = Nada para fazer.
+tarefas.vazia_sub = Peça ao agente ou adicione no terminal.
+tarefas.aviso_nova = Tarefa proposta: {texto}
+tarefas.aviso_duplicada = Já existe: {texto}
+a11y.tarefa = {texto}, Espaço conclui
+a11y.proposta = Proposta da IA: {texto}
+
+# Pomodoro (original do Eavely)
+pomodoro.nome = Pomodoro
+pomodoro.foco = Foco
+pomodoro.pausa = Pausa
+pomodoro.pausa_longa = Pausa longa
+pomodoro.ciclo = {i} de {n}
+pomodoro.comecar = Começar
+pomodoro.pausar = Pausar
+pomodoro.continuar = Continuar
+pomodoro.pular = Pular
+pomodoro.parar = Reiniciar
+pomodoro.confirmar = Reiniciar o pomodoro?
+pomodoro.confirmar_pular = Pular esta etapa?
+pomodoro.cancelar = Cancelar
+pomodoro.predef = {f}/{p} min
+pomodoro.personalizado = Personalizado
+pomodoro.auto = Avançar sozinho
+a11y.editar_tempo = Editar o tempo
+pomodoro.ciclos_ate = Ciclos até a longa
+pomodoro.minutos = {n} min
+pomodoro.hoje = Hoje: {t} focado
+pomodoro.hoje_zero = Hoje: 0m
+pomodoro.dur_hm = {h}h {m}m
+pomodoro.dur_m = {m}m
+pomodoro.menos = −
+pomodoro.mais = +
+cfg.iniciar = Iniciar com o Windows
+cfg.reduzir = Reduzir movimento
+cfg.hover = Abrir ao passar o mouse
+cfg.atalho = Atalho do timer
+cfg.hud_volume = Aviso de volume
+cfg.hud_bateria = Aviso de bateria
+cfg.ligado = ligado
+cfg.desligado = desligado
+a11y.configuracoes = Configurações
+a11y.mudo = Silenciar
+a11y.desmudar = Ativar som
+
+# Mídia (Narrador)
+a11y.aleatorio = Aleatório
+a11y.anterior = Anterior
+a11y.proxima = Próxima
+a11y.repetir = Repetir
+a11y.tocar = Tocar
+a11y.pausar = Pausar
+
+# Prateleira (upload.ts:33-38; strings.json: "Drop your files here", "PDF", "Images", "Code", "Docs")
+soltar.titulo = Solte seus arquivos aqui
+soltar.pdf = PDF
+soltar.imagens = Imagens
+soltar.codigo = Código
+soltar.docs = Docs
+shelf.pasta = Pasta
+shelf.remover = Remover {nome}
+shelf.limpar = Limpar tudo
+shelf.excluido = Arquivo excluído pelo usuário
+shelf.menos = menos
+shelf.pagina = Página {i} de {n}
+
+# Abas do cabeçalho (Narrador)
+a11y.aba_inicio = Início
+a11y.aba_soltar = Soltar arquivos
+a11y.aba_pomodoro = Pomodoro
+
+# Tonto (views.ts:765-766; strings.json "Too many hits at once.", "Give me a sec — …")
+tonto.titulo = Muitas batidas de uma vez.
+tonto.sub = Um segundo — voltando ao trabalho em três segundos.
+
+# Menu do ícone na bandeja (tray.rs do Coucou)
+bandeja.abrir = Abrir
+bandeja.config = Configurações
+bandeja.sair = Sair
+cfg.todas = Todas as configurações
+# janela de Configurações
+janela.geral = Geral
+janela.huds = Avisos (HUD)
+janela.atalhos = Atalhos
+janela.hover_dica = Passar o mouse abre a ilha; ela recolhe logo depois que o mouse sai.
+janela.recolher = Fechar sozinho
+janela.recolher_dica = segundos depois de sair da ilha
+janela.monitor = A ilha fica na
+janela.monitor_auto = Automático
+janela.monitor_n = Monitor {n} · {l}×{a}
+janela.relogio = Relógio na ilha parada
+janela.relogio_dica = Hora e data quando nada está acontecendo.
+janela.huds_dica = Aviso curto na ilha; o do Windows continua aparecendo.
+janela.atalho_ilha = Abrir a ilha
+janela.atalhos_dica = Funcionam em qualquer app. Clique num atalho para alterá-lo e pressione as novas teclas — Esc cancela.
+janela.aperte = Aperte as teclas…
+janela.nenhum = nenhum
+janela.sem_ilha = Sem resposta da ilha. Confira se o Eavely está aberto; nada é gravado sem ela.
+janela.tentar = Tentar de novo
+janela.buscar = Buscar ajustes
+janela.grupo = Ilha
+janela.nada = Nada encontrado
+janela.sub_geral = A ilha, como ela se comporta e onde fica.
+janela.sub_huds = Os avisos curtos de volume e bateria.
+janela.sub_pomodoro = Os tempos do foco e das pausas.
+janela.sub_atalhos = As teclas que abrem a ilha e o timer.
+janela.sec_avisos = Avisos na ilha
+janela.sec_tempos = Tempos
+janela.sec_atalhos = De qualquer lugar
+janela.minutos = minutos
+janela.ciclos = ciclos
+janela.restaurar = Restaurar padrões
+janela.hover = Abrir ao passar o cursor
+janela.em_breve = Em breve
+janela.abas = Abas ativas
+janela.agentes = Agentes
+janela.chat = Chat
+janela.integracoes = Integrações
+janela.mail_geral = Visão geral
+janela.regras = Regras
+janela.proibidas = Palavras proibidas
+janela.vip = VIP
+janela.sub_abas = As abas da ilha, a ordem e as cores.
+janela.sub_agentes = Claude Code, Codex e os outros agentes que o Eavy acompanha.
+janela.sub_chat = A IA do chat da ilha, com as suas chaves.
+janela.sub_integracoes = GitHub, GitLab, n8n, Notion e o resto.
+janela.sub_mail = Seu e-mail na ilha.
+janela.som = Som
+janela.pasta_sons = Abrir a pasta de sons
+janela.recarregar_sons = Recarregar os sons
+janela.alertas_todas = Abrir com alertas de todas as abas
+janela.fechada_mostra = A ilha fechada mostra
+janela.recap = Resumo da semana
+janela.idioma = Idioma
+janela.abas_dica = Escolher as ferramentas que aparecem na ilha ainda não dá.
+janela.principal = Ferramenta principal
+janela.onde_programa = Onde você programa
+janela.ia_do_chat = IA do chat
+janela.claude_dica = Com os hooks, os pedidos e as perguntas do Claude Code aparecem na ilha.
+janela.ganchos_instalar = Instalar hooks
+janela.ganchos_remover = Remover hooks
+janela.uso_plano = Uso do plano
+janela.uso_ilha = Mostrar na ilha
+janela.uso_fechada = Mostrar na ilha fechada
+janela.assinaturas = Suas assinaturas de IA
+janela.chave_api = Chave de API
+janela.modelo = Modelo
+janela.provedores = Provedores do chat
+janela.locais = Modelos locais
+janela.compativel = Compatível com OpenAI
+janela.spotify_dica = A música que está tocando já aparece na ilha, pelo Windows.
+janela.mail_dica = O e-mail vai usar o Gmail. Ainda não funciona.
+janela.abrir_chat = Abrir o chat
+janela.ir_alerta = Ir ao pedido que está esperando
+janela.abrir_terminal = Abrir o terminal
+janela.proxima_aba = Próxima aba
+janela.aba_anterior = Aba anterior
+janela.mudo = Silenciar o Eavy
+janela.para_mesa = Mandar o Eavy para a área de trabalho
+janela.guarda_roupa = Abrir o guarda-roupa
+janela.na_ilha = Na ilha aberta
+janela.fechar_ilha = Fechar a ilha
+janela.permitir = Permitir o pedido do agente
+janela.negar = Negar o pedido do agente
+janela.abas_lado = Aba seguinte ou anterior
+janela.aba_numero = Ir para a aba 1 a 9
+janela.itens_lista = Percorrer os itens da lista
+janela.abrir_item = Abrir o item selecionado
+janela.diff = Abrir ou fechar o diff
+janela.enviar = Enviar a mensagem
+janela.nova_conversa = Começar uma conversa nova
+janela.abrir_config = Abrir as Configurações
+janela.fixar = Manter a ilha aberta
+janela.atualizacoes = Atualizações
+versao.avisar = Avisar versão nova
+versao.verificar = Verificar agora
+versao.instalar = Instalar {v}
+versao.verificando = Procurando versão nova…
+versao.baixando = Baixando… {p} %
+versao.instalando = Instalando… o Eavely fecha e volta sozinho.
+versao.em_dia = O Eavely está em dia
+versao.voce_tem = Você tem a {v}
+versao.voltar = Voltar para a {v}
+versao.confirmar = Clique de novo para voltar à {v}
+versao.rodape = Uma atualização só é instalada depois do seu clique, com a assinatura conferida.
+versao.pergunta = Avisar quando sair versão nova?
+versao.pergunta_linha = O Eavy olha as versões do Eavely algumas vezes por dia e avisa quando sair uma. Nada sobre você é enviado.
+versao.sim = Sim, me avise
+versao.nao = Não, obrigado
+versao.saiu = Saiu o Eavely {v}
+versao.falhou = A atualização não deu certo
+versao.agora = Atualizar agora
+versao.depois = Depois
+versao.ok = OK
+janela.sobre = Sobre
+janela.sobre_credito = Interface e animações do Coucou, de Louis Raillé. O Eavy é baseado no personagem do Coucou.
+hooks.nao = Estado: não instalados.
+hooks.sim = Estado: instalados. Valem para as próximas sessões do Claude Code.
+hooks.outro_dev = Estado: instalados no outro canal (Dev).
+hooks.outro_stable = Estado: instalados no outro canal (estável).
+hooks.aviso = Isto altera a configuração do Claude Code (settings.json). Uma cópia é guardada antes.
+hooks.trazer = Trazer para este canal
+hooks.confirmar_instalar = Clique de novo para alterar o Claude Code
+hooks.confirmar_remover = Clique de novo para remover

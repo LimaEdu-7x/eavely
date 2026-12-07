@@ -1,0 +1,9 @@
+# key = text. {name} is an argument. Every key must also exist in pt.txt (test).
+pedido.titulo = {agente} wants to use {ferramenta}
+pedido.permitir = Allow
+pedido.negar = Deny
+pedido.sempre = Always
+pedido.no_terminal = Answer in terminal
+pergunta.outro = Other…
+pergunta.no_terminal = Answer in the terminal
+aviso.terminou = {agente} finished

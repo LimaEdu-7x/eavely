@@ -1,0 +1,13 @@
+[package]
+name = "eavely-shelf"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+# Registro do shelf em JSON (caminho e identidade NTFS de cada item).
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+# Identidade NTFS e reabrir por ID (mover/renomear). Só as features de arquivo.
+windows = { version = "0.62.2", features = ["Win32_Foundation", "Win32_Security", "Win32_Storage_FileSystem"] }

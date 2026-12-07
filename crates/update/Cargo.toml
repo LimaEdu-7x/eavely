@@ -1,0 +1,16 @@
+[package]
+name = "eavely-update"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+# ed25519: assinatura do manifesto (o Windows não tem ed25519).
+ed25519-dalek = { version = "2", default-features = false, features = ["std"] }
+# Integridade de cada arquivo baixado.
+sha2 = { version = "0.10", default-features = false }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+# HTTP síncrono pequeno. TLS do próprio Windows (SChannel) e certificados do sistema.
+ureq = { version = "3", default-features = false, features = ["native-tls-no-default"] }

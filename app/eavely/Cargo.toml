@@ -1,0 +1,28 @@
+[package]
+name = "eavely"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+eavely-agents = { path = "../../crates/agents" }
+eavely-common = { path = "../../crates/common" }
+eavely-core = { path = "../../crates/core" }
+eavely-hud = { path = "../../crates/hud" }
+eavely-media = { path = "../../crates/media" }
+eavely-shelf = { path = "../../crates/shelf" }
+eavely-shell = { path = "../../crates/shell" }
+eavely-tasks = { path = "../../crates/tasks" }
+eavely-ui = { path = "../../crates/ui" }
+eavely-update = { path = "../../crates/update" }
+tokio = { version = "1", features = ["rt-multi-thread", "sync", "time", "macros"] }
+tracing = "0.1"
+# Autostart: chave Run do usuário (HKCU), sem instalar nada.
+windows = { version = "0.62.2", features = ["Win32_System_Console", "Win32_System_Registry", "Win32_Foundation", "Win32_UI_WindowsAndMessaging"] }
+
+[dev-dependencies]
+serde_json = "1"
+# Só no teste da atualização: assinar um manifesto com chave de teste.
+ed25519-dalek = { version = "2", default-features = false, features = ["std"] }
+sha2 = { version = "0.10", default-features = false }

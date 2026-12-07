@@ -1,0 +1,17 @@
+[workspace]
+resolver = "3"
+members = ["crates/*", "app/*"]
+exclude = ["third_party"]
+
+[workspace.package]
+version = "1.0.0"
+edition = "2024"
+license = "Apache-2.0"
+publish = false
+
+[profile.release]
+debug = "line-tables-only" # pilha legível nas medições, custo pequeno
+
+# makepad-hal local: sem as threads de gamepad (ver CREDITS.md).
+[patch."https://github.com/makepad/makepad"]
+makepad-hal = { path = "third_party/makepad-hal" }
